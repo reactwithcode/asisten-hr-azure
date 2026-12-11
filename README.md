@@ -1,7 +1,6 @@
 # Asisten Kebijakan HR dengan Microsoft Foundry
 
-Proyek ide nomor 6 dari AI Engineer Batch 1. Aplikasi menjawab pertanyaan
-regulasi ketenagakerjaan Indonesia berdasarkan kutipan PDF dan menghitung
+Aplikasi menjawab pertanyaan regulasi ketenagakerjaan Indonesia berdasarkan kutipan PDF dan menghitung
 statistik attrition dari CSV lokal. Versi ini memakai Azure OpenAI di Microsoft
 Foundry untuk embedding dan jawaban, Azure AI Search untuk pencarian hybrid,
 serta Microsoft Entra ID untuk autentikasi. Document Intelligence F0 tersedia
